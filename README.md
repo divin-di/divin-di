@@ -21,11 +21,15 @@ Data Engineer with 3+ years of experience in cloud data platforms, ETL moderniza
 | Streaming | Apache Kafka · Spark Structured Streaming |
 | Databases | PostgreSQL · SQL Server |
 | Engineering practices | Git · CI/CD · Data quality · Monitoring |
+| Machine learning & NLP | scikit-learn · NLTK · TF-IDF · K-Means · t-SNE |
+| Analytics | Pandas · Matplotlib · Seaborn · Power BI |
 | Applied AI | RAG · LangChain · LangGraph |
 
-## Selected projects
+## Project portfolio
 
-A selection of portfolio projects and engineering explorations. See each repository for implementation details and current scope.
+A selection of portfolio projects across data engineering, applied machine learning and business analytics. See each repository for implementation details and current scope.
+
+### 01 · Data Engineering & Platforms
 
 | Project | Focus |
 | :--- | :--- |
@@ -35,6 +39,19 @@ A selection of portfolio projects and engineering explorations. See each reposit
 | [E-commerce Data ETL](https://github.com/divin-di/ECOM-DATA_ETL) | Data integration and transformation |
 | [Data Modeling](https://github.com/divin-di/Data-Modeling) | Analytical data modeling |
 | [ETL Refresh Monitor](https://github.com/divin-di/ETL_REFRESH_MORNITOR) | Pipeline monitoring and operational reliability |
+
+### 02 · Machine Learning & NLP
+
+| Project | Focus | Technologies |
+| :--- | :--- | :--- |
+| [NYC Job Data Analysis](https://github.com/divin-di/Final-year-project-NYC-job-data-analysis) | Job description analysis, unsupervised clustering and visualization | TF-IDF · K-Means · t-SNE · NLTK · scikit-learn |
+
+### 03 · Data Analytics & Business Intelligence
+
+| Project | Focus | Technologies |
+| :--- | :--- | :--- |
+| [Superstore Sales Analysis](https://github.com/divin-di/Sales-analysis) | Exploratory sales analysis and business visualization | Pandas · Matplotlib · Seaborn |
+| [Quantium Sales Processing](https://github.com/divin-di/quantium-starter-repo) | Retail transaction cleansing and aggregation | Python · Data wrangling |
 
 ## Engineering principles
 
